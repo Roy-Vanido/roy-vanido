@@ -7,7 +7,7 @@
 <br><p align="center"> $\color{#f07b0e}{\text{" HEY LOSERS! WHAT'RE YOUU DOING HERE? "}}$
 <br><p align="center"> ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fhatzgng%2Fhatzgng&label=GANG%20APPLICANTZ%20!!&labelColor=%23e17d12&countColor=%23ffff88&style=plastic&labelStyle=upper)
 <br><p align="center"> $\color{#f07b0e}{\text{judasㅤroy}}$ ㅤ(►__◄)ㅤ $\color{#e14212}{\text{reynoldㅤerinㅤetcㅤᓚᘏᗢㅤ}}$
-<br><p align="center"> $\color{#f07b0e}{\text{019ㅤyrs old}}$ ㅤo(TヘTo)ㅤ $\color{#e14212}{\text{agender , ㅤbisexual , ㅤqueerplationic}}$
+<br><p align="center"> $\color{#f07b0e}{\text{019ㅤyrs old}}$ ㅤo(TヘTo)ㅤ $\color{#e14212}{\text{agender , ㅤbisexual , ㅤdemiromantic}}$
 
 <br><p align="center"> <img width="200" height="200" alt="tumblr_72b6ec7d549553bb92fc98df63c73331_8604b17a_640" src="https://github.com/user-attachments/assets/794d4fcd-2468-4d12-8df4-263dd26f9f08" />
 
